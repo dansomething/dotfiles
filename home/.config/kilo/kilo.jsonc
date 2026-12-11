@@ -24,6 +24,9 @@
       "git commit *": "ask",
       "git push *": "ask",
       "rm *": "ask",
+    },
+    "external_directory": {
+      "/tmp/*": "allow"
     }
   }
 }
