@@ -42,11 +42,11 @@ Thumbs.db
 .ignore
 project.properties
 .notags
-.vim/
-.vimrc
-.vimspector.json
-.vimspector.session
-Session.vim
+**/.vim/
+**/.vimrc
+**/.vimspector.json
+**/.vimspector.session
+**/Session.vim
 tags
 tags.lock
 tags.temp
